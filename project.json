@@ -5,7 +5,23 @@
   },
   "data": {
     "dataTypes": [],
-    "globalVariableLists": [],
+    "globalVariableLists": [
+      {
+        "name": "GVL",
+        "variables": [
+          {
+            "name": "GlobalVar",
+            "type": {
+              "definition": "base-type",
+              "value": "DINT"
+            },
+            "class": "global",
+            "location": "",
+            "documentation": ""
+          }
+        ]
+      }
+    ],
     "pous": [],
     "configuration": {
       "resource": {

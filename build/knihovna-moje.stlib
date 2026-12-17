@@ -213,6 +213,74 @@
         "properties": []
       },
       {
+        "name": "TANK",
+        "displayName": "tank",
+        "inputs": [
+          {
+            "name": "VALUE",
+            "type": "BOOL",
+            "attributes": [
+              {
+                "name": "hmi_main"
+              }
+            ],
+            "displayName": "Value"
+          }
+        ],
+        "outputs": [],
+        "inouts": [],
+        "extends": "HMIELEMENT",
+        "attributes": [
+          {
+            "name": "hmi_palette",
+            "value": "knihovna-moje"
+          }
+        ],
+        "locals": [],
+        "methods": [
+          {
+            "name": "NATURALWIDTH",
+            "displayName": "NaturalWidth",
+            "visibility": "PROTECTED",
+            "returnType": {
+              "type": "DINT"
+            },
+            "isOverride": true,
+            "inputs": [],
+            "outputs": [],
+            "inouts": [],
+            "parameters": []
+          },
+          {
+            "name": "NATURALHEIGHT",
+            "displayName": "NaturalHeight",
+            "visibility": "PROTECTED",
+            "returnType": {
+              "type": "DINT"
+            },
+            "isOverride": true,
+            "inputs": [],
+            "outputs": [],
+            "inouts": [],
+            "parameters": []
+          },
+          {
+            "name": "DRAW",
+            "displayName": "Draw",
+            "visibility": "PROTECTED",
+            "returnType": {
+              "type": "BOOL"
+            },
+            "isOverride": true,
+            "inputs": [],
+            "outputs": [],
+            "inouts": [],
+            "parameters": []
+          }
+        ],
+        "properties": []
+      },
+      {
         "name": "FB_CUSTOM_PWM",
         "inputs": [
           {
@@ -259,8 +327,25 @@
       }
     ],
     "interfaces": [],
-    "types": [],
-    "globals": [],
+    "types": [
+      {
+        "name": "GVL_TYPE",
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "GLOBALVAR",
+            "displayName": "GlobalVar",
+            "type": "DINT"
+          }
+        ]
+      }
+    ],
+    "globals": [
+      {
+        "name": "GVL",
+        "type": "GVL_TYPE"
+      }
+    ],
     "headers": [],
     "isBuiltin": false,
     "sourceFiles": [
@@ -268,11 +353,33 @@
       "FB_L298N.st",
       "FB_RotaryEncoder.st",
       "FB_Toggle.st",
+      "_types.st",
+      "_globals.st",
+      "tank.st",
       "FB_CUSTOM_PWM.cpp"
     ],
     "displayName": "knihovna-moje"
   },
   "chunks": [
+    {
+      "name": "GVL_TYPE",
+      "kind": "type",
+      "header": "struct GVL_TYPE {\n    IEC_DINT GLOBALVAR{};\n};\n\nusing IEC_GVL_TYPE = GVL_TYPE;\n",
+      "cpp": "",
+      "deps": []
+    },
+    {
+      "name": "GVL",
+      "kind": "inlineGlobal",
+      "header": "inline GVL_TYPE GVL{};",
+      "cpp": "",
+      "deps": [
+        {
+          "library": "knihovna-moje",
+          "name": "GVL_TYPE"
+        }
+      ]
+    },
     {
       "name": "FB_CUSTOM_PWM_CTRL",
       "kind": "functionBlock",
@@ -342,6 +449,40 @@
       ]
     },
     {
+      "name": "TANK",
+      "kind": "functionBlock",
+      "header": "class TANK : public HMIELEMENT {\npublic:\n    // Inputs\n    IEC_BOOL VALUE;\n\n    // Constructor\n    TANK();\n\n    // Execute function block\n    void operator()();\n\nprotected:\n    IEC_DINT NATURALWIDTH() override;\n    IEC_DINT NATURALHEIGHT() override;\n    IEC_BOOL DRAW() override;\npublic:\n\n    virtual ~TANK() = default;\n};\n",
+      "cpp": "TANK::TANK() {\n    // Initialize variables\n}\n\nvoid TANK::operator()() {\n}\n\nIEC_DINT TANK::NATURALWIDTH() {\n    IEC_DINT NATURALWIDTH_result;\n    NATURALWIDTH_result = 48;\n    return NATURALWIDTH_result;\n}\n\nIEC_DINT TANK::NATURALHEIGHT() {\n    IEC_DINT NATURALHEIGHT_result;\n    NATURALHEIGHT_result = 48;\n    return NATURALHEIGHT_result;\n}\n\nIEC_BOOL TANK::DRAW() {\n    IEC_BOOL DRAW_result;\n    [&]() { auto __seq1 = this->CENTERX(); auto __seq2 = this->CENTERY(); return HMI_FILLCIRCLE(__seq1, __seq2, MIN(WIDTH, HEIGHT) / 2, SEL(VALUE, COLOR.BORDER, COLOR.SUCCESS)); }();\n    DRAW_result = true;\n    return DRAW_result;\n}\n",
+      "deps": [
+        {
+          "library": "iec-std-functions",
+          "name": "MIN"
+        },
+        {
+          "library": "iec-std-functions",
+          "name": "SEL"
+        },
+        {
+          "library": "standard-widgets",
+          "name": "COLOR"
+        },
+        {
+          "library": "standard-widgets",
+          "name": "HMIELEMENT"
+        },
+        {
+          "library": "standard-widgets",
+          "name": "HMI_FILLCIRCLE"
+        }
+      ],
+      "headers": [
+        {
+          "name": "hmi_core.h",
+          "version": "1"
+        }
+      ]
+    },
+    {
       "name": "FB_L298N",
       "kind": "functionBlock",
       "header": "class FB_L298N {\npublic:\n    // Inputs\n    IEC_INT PROCENTA;\n    IEC_BOOL FORWARD;\n    IEC_BOOL BACKWARDS;\n    IEC_BOOL E_STOP;\n    // Outputs\n    IEC_UINT PWM_OUT;\n    IEC_BOOL IN1;\n    IEC_BOOL IN2;\n    // Local variables\n    FB_CUSTOM_PWM_CTRL FB_CUSTOM_PWM_CTRL0;\n\n    // Implicit IEC 61131-3 ENO pin (mirrors EN)\n    IEC_BOOL ENO = true;\n\n    // Constructor\n    FB_L298N();\n\n    // Execute function block\n    void operator()();\n\n    virtual ~FB_L298N() = default;\n};\n",
@@ -406,8 +547,26 @@
       "source": "FUNCTION_BLOCK FB_Toggle\n  VAR_INPUT\n    IN : BOOL;\n  END_VAR\n  VAR_OUTPUT\n    OUT : BOOL;\n  END_VAR\n  VAR\n    puls : BOOL;\n    R_TRIG0 : R_TRIG;\n  END_VAR\n\n  R_TRIG0(CLK := IN);\n  puls := R_TRIG0.Q;\n  OUT := NOT(OUT) AND puls OR OUT AND NOT(puls);\nEND_FUNCTION_BLOCK\n"
     },
     {
+      "fileName": "_types.st",
+      "source": "TYPE\n  GVL_TYPE : STRUCT\n    GlobalVar : DINT;\n  END_STRUCT;\nEND_TYPE\n",
+      "category": "data-type"
+    },
+    {
+      "fileName": "_globals.st",
+      "source": "  VAR_GLOBAL\n    GVL : GVL_TYPE;\n  END_VAR\n",
+      "category": "globals"
+    },
+    {
+      "fileName": "tank.st",
+      "source": "{attribute 'hmi_palette' := 'knihovna-moje'}\nFUNCTION_BLOCK tank EXTENDS HmiElement\n  VAR_INPUT\n    {attribute 'hmi_main'}\n    Value : BOOL;\n  END_VAR\n  METHOD PROTECTED OVERRIDE NaturalWidth : DINT\n    NaturalWidth := 48;\n  END_METHOD\n  METHOD PROTECTED OVERRIDE NaturalHeight : DINT\n    NaturalHeight := 48;\n  END_METHOD\n  METHOD PROTECTED OVERRIDE Draw : BOOL\n    HMI_FillCircle(CenterX(), CenterY(), MIN(Width, Height) / 2, SEL(Value, COLOR.Border, COLOR.Success));\n    Draw := TRUE;\n  END_METHOD\nEND_FUNCTION_BLOCK\n"
+    },
+    {
       "fileName": "FB_CUSTOM_PWM.cpp",
       "source": "FUNCTION_BLOCK FB_CUSTOM_PWM\n  VAR_INPUT\n    PinNr : UINT := 2; (* default: PinNr = 2 (Backlight) *)\n    iDutycycle : INT; (* Střída v procentech: 0 ... 100 % *)\n    bEnable : BOOL := FALSE;\n  END_VAR\n  VAR_OUTPUT\n    bActive : BOOL;    (* TRUE: PWM výstup je aktivní (> 0 %) *)\n    bError : BOOL;     (* TRUE: Vstup iDutycycle > 100 % *)\n    wRawDuty : UINT;   (* Hodnota zápisu do PWM registru: 0 ... 4095 *)\n  END_VAR\n  VAR_EXTERNAL\n  END_VAR\n/* ================================================================\n *  C/C++ FUNCTION BLOCK\n * ================================================================ */\n\n#include <stdio.h>\n#include <stdint.h>\n#include <stdbool.h>\n#include <Arduino.h>\n\n// Nastavení rozlišení a maximální hodnota střídy podle architektury\n#if defined(ESP32)\n  const int PWM_FREQU = 1000;\n  const int PWM_RES = 12;\n  const int MAX_DUTY_CYCLE = (1 << PWM_RES) - 1; // 4095 (12 bitů)\n#elif defined(ESP8266)\n  const int MAX_DUTY_CYCLE = 1023;                // 1023 (10 bitů)\n#else\n  // AVR Arduino (Uno, Mega, Nano), STM32, RP2040 atd.\n  const int MAX_DUTY_CYCLE = 255;                 // 255 (8 bitů)\n#endif\n\nvoid setup()\n{\n  #if defined(ESP32)\n    ledcAttach(PinNr, PWM_FREQU, PWM_RES);\n  #elif defined(ESP8266)\n    analogWriteFreq(1000); // Nastavení frekvence PWM 1 kHz pro ESP8266\n  #endif\n}\n\nvoid loop()\n{ \n  // Detekce chyby rozsahu vstupu (mimo rozsah 0 až 100 %)\n  bError = (iDutycycle < 0) || (iDutycycle > 100);\n\n  int dimmer = 0;\n\n  // Výpočet střídy proběhne pouze při povolení a platném vstupu\n  if (bEnable && !bError)\n  {\n    int dutyPercent = constrain((int)iDutycycle, 0, 100);\n    dimmer = map(dutyPercent, 0, 100, 0, MAX_DUTY_CYCLE);\n  }\n\n  // Zápis na HW pin podle mikrokontroléru\n  #if defined(ESP32)\n    ledcWrite(PinNr, dimmer);\n  #else\n    analogWrite(PinNr, dimmer);\n  #endif\n\n  // Aktualizace stavových výstupů PLC\n  wRawDuty = (uint16_t)dimmer;\n  bActive = bEnable && (dimmer > 0);\n}\n\nEND_FUNCTION_BLOCK"
     }
-  ]
+  ],
+  "wasmObjects": {
+    "hmi": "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",
+    "hmi-factory": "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"
+  }
 }

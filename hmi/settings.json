@@ -1,0 +1,18 @@
+{
+  "startScreen": "",
+  "framePeriodMs": 100,
+  "roles": {},
+  "pin": {
+    "enabled": false,
+    "value": ""
+  },
+  "relock": {
+    "mode": "never"
+  },
+  "themes": [],
+  "defaultTheme": "Autonomy",
+  "fontVariant": "compact",
+  "touchCalibration": {
+    "mode": "once"
+  }
+}
