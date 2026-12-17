@@ -11,11 +11,11 @@
         "variables": [
           {
             "name": "GlobalVar",
+            "class": "global",
             "type": {
               "definition": "base-type",
               "value": "DINT"
             },
-            "class": "global",
             "location": "",
             "documentation": ""
           }
