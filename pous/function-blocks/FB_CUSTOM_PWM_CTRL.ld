@@ -22,12 +22,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
       "id": "rung_CUSTOM_PWM_CTRL_171f24b6-402d-4ebd-a424-bf9eceaaf5da",
       "comment": "",
       "defaultBounds": [
-        300,
-        100
+        289.4,
+        115
       ],
       "reactFlowViewport": [
-        484,
-        214
+        289.4,
+        115
       ],
       "nodes": [
         {
@@ -35,18 +35,18 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "type": "powerRail",
           "position": {
             "x": 0,
-            "y": 30
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -62,12 +62,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -81,12 +81,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 3,
-                "y": 50
+                "x": 0,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "left-rail",
               "position": "right",
@@ -107,11 +107,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 115,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 115
           },
           "draggable": false,
           "selectable": false,
@@ -122,19 +122,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "BLOCK_1a681ec2-2fdb-4399-ae6d-61fcfe4a9f71",
           "type": "block",
           "position": {
-            "x": 143,
-            "y": 14
+            "x": 88.6,
+            "y": 8
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 50
+                  "x": 88.6,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -147,12 +147,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 90
+                  "x": 88.6,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "MN",
                 "position": "left",
@@ -165,12 +165,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 130
+                  "x": 88.6,
+                  "y": 72
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 64
                 },
                 "id": "IN",
                 "position": "left",
@@ -183,12 +183,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 170
+                  "x": 88.6,
+                  "y": 90
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 156
+                  "y": 82
                 },
                 "id": "MX",
                 "position": "left",
@@ -201,12 +201,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 221,
-                  "y": 50
+                  "x": 157.6,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 78,
-                  "y": 36
+                  "x": 69,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -219,12 +219,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 221,
-                  "y": 90
+                  "x": 157.6,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 78,
-                  "y": 76
+                  "x": 69,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -239,12 +239,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 50
+                  "x": 88.6,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -257,12 +257,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 90
+                  "x": 88.6,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "MN",
                 "position": "left",
@@ -275,12 +275,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 130
+                  "x": 88.6,
+                  "y": 72
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 64
                 },
                 "id": "IN",
                 "position": "left",
@@ -293,12 +293,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 170
+                  "x": 88.6,
+                  "y": 90
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 156
+                  "y": 82
                 },
                 "id": "MX",
                 "position": "left",
@@ -313,12 +313,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 221,
-                  "y": 50
+                  "x": 157.6,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 78,
-                  "y": 36
+                  "x": 69,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -331,12 +331,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 221,
-                  "y": 90
+                  "x": 157.6,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 78,
-                  "y": 76
+                  "x": 69,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -350,12 +350,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 143,
-                "y": 50
+                "x": 88.6,
+                "y": 36
               },
               "relPosition": {
                 "x": 0,
-                "y": 36
+                "y": 28
               },
               "id": "EN",
               "position": "left",
@@ -368,12 +368,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 221,
-                "y": 50
+                "x": 157.6,
+                "y": 36
               },
               "relPosition": {
-                "x": 78,
-                "y": 36
+                "x": 69,
+                "y": 28
               },
               "id": "ENO",
               "position": "right",
@@ -490,11 +490,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": true,
             "deletable": true
           },
-          "width": 78,
-          "height": 180,
+          "width": 69,
+          "height": 95,
           "measured": {
-            "width": 78,
-            "height": 180
+            "width": 69,
+            "height": 95
           },
           "draggable": true,
           "selectable": true,
@@ -505,19 +505,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "right-rail-rung_CUSTOM_PWM_CTRL_171f24b6-402d-4ebd-a424-bf9eceaaf5da",
           "type": "powerRail",
           "position": {
-            "x": 481,
-            "y": 30
+            "x": 289.4,
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 289.4,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -533,12 +533,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 289.4,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -553,12 +553,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 297,
-                "y": 50
+                "x": 289.4,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "right-rail",
               "position": "left",
@@ -579,11 +579,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 115,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 115
           },
           "draggable": false,
           "selectable": false,
@@ -594,25 +594,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_55e70484-1926-453a-81d2-ef0689182ae4",
           "type": "variable",
           "position": {
-            "x": 33,
-            "y": 74
+            "x": 14,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 62.599999999999994,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 62.599999999999994,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 90
+                  "x": 76.6,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -624,12 +624,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 90
+                  "x": 76.6,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -639,12 +639,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 193,
-                "y": 90
+                "x": 76.6,
+                "y": 54
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 62.599999999999994,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -683,25 +683,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_39fbcc81-a14e-412e-b42c-d4a60c1a960c",
           "type": "variable",
           "position": {
-            "x": 33,
-            "y": 114
+            "x": 14,
+            "y": 63
           },
-          "width": 80,
-          "height": 32,
+          "width": 62.599999999999994,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 62.599999999999994,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 130
+                  "x": 76.6,
+                  "y": 72
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -713,12 +713,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 130
+                  "x": 76.6,
+                  "y": 72
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -728,12 +728,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 193,
-                "y": 130
+                "x": 76.6,
+                "y": 72
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 62.599999999999994,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -781,25 +781,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_8cb5c77c-e2eb-4080-bb17-49f1d6716246",
           "type": "variable",
           "position": {
-            "x": 33,
-            "y": 154
+            "x": 14,
+            "y": 81
           },
-          "width": 80,
-          "height": 32,
+          "width": 62.599999999999994,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 62.599999999999994,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 170
+                  "x": 76.6,
+                  "y": 90
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -811,12 +811,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 170
+                  "x": 76.6,
+                  "y": 90
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 62.599999999999994,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -826,12 +826,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 193,
-                "y": 170
+                "x": 76.6,
+                "y": 90
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 62.599999999999994,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -870,25 +870,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_e17cb96f-d588-4b65-add6-84716a6d33c3",
           "type": "variable",
           "position": {
-            "x": 251,
-            "y": 74
+            "x": 169.6,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 105.80000000000001,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 105.80000000000001,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 251,
-                  "y": 90
+                  "x": 169.6,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -899,12 +899,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 251,
-                  "y": 90
+                  "x": 169.6,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -915,12 +915,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 251,
-                "y": 90
+                "x": 169.6,
+                "y": 54
               },
               "relPosition": {
                 "x": 0,
-                "y": 16
+                "y": 9
               },
               "id": "input",
               "position": "left",
@@ -1000,18 +1000,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "targetHandle": "input"
         }
       ],
-      "selectedNodes": []
+      "selectedNodes": [],
+      "handleBranches": []
     },
     {
       "id": "rung_PWM_CTRL_1eecedf4-bd5a-42b3-837f-21f13010ff13",
       "comment": "",
       "defaultBounds": [
-        300,
-        100
+        684.4,
+        97
       ],
       "reactFlowViewport": [
-        820,
-        174
+        684.4,
+        97
       ],
       "nodes": [
         {
@@ -1019,18 +1020,18 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "type": "powerRail",
           "position": {
             "x": 0,
-            "y": 30
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -1046,12 +1047,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -1065,12 +1066,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 3,
-                "y": 50
+                "x": 0,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "left-rail",
               "position": "right",
@@ -1091,11 +1092,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 97,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 97
           },
           "draggable": false,
           "selectable": false,
@@ -1106,19 +1107,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "BLOCK_0a894612-bbb4-44ea-bdca-69614e8971f5",
           "type": "block",
           "position": {
-            "x": 143,
-            "y": 14
+            "x": 131.8,
+            "y": 8
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 50
+                  "x": 131.8,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -1131,12 +1132,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 90
+                  "x": 131.8,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "IN",
                 "position": "left",
@@ -1149,12 +1150,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 227,
-                  "y": 50
+                  "x": 206.20000000000002,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 84,
-                  "y": 36
+                  "x": 74.4,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -1167,12 +1168,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 227,
-                  "y": 90
+                  "x": 206.20000000000002,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 84,
-                  "y": 76
+                  "x": 74.4,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -1187,12 +1188,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 50
+                  "x": 131.8,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -1205,12 +1206,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 143,
-                  "y": 90
+                  "x": 131.8,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "IN",
                 "position": "left",
@@ -1225,12 +1226,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 227,
-                  "y": 50
+                  "x": 206.20000000000002,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 84,
-                  "y": 36
+                  "x": 74.4,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -1243,12 +1244,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 227,
-                  "y": 90
+                  "x": 206.20000000000002,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 84,
-                  "y": 76
+                  "x": 74.4,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -1262,12 +1263,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 143,
-                "y": 50
+                "x": 131.8,
+                "y": 36
               },
               "relPosition": {
                 "x": 0,
-                "y": 36
+                "y": 28
               },
               "id": "EN",
               "position": "left",
@@ -1280,12 +1281,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 227,
-                "y": 50
+                "x": 206.20000000000002,
+                "y": 36
               },
               "relPosition": {
-                "x": 84,
-                "y": 36
+                "x": 74.4,
+                "y": 28
               },
               "id": "ENO",
               "position": "right",
@@ -1381,11 +1382,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": true,
             "deletable": true
           },
-          "width": 84,
-          "height": 100,
+          "width": 74.4,
+          "height": 59,
           "measured": {
-            "width": 84,
-            "height": 100
+            "width": 74.4,
+            "height": 59
           },
           "draggable": true,
           "selectable": true,
@@ -1396,19 +1397,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "BLOCK_35480943-3fd1-405f-bc9e-7598567bbcd1",
           "type": "block",
           "position": {
-            "x": 467,
-            "y": 14
+            "x": 498.59999999999997,
+            "y": 8
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 50
+                  "x": 498.59999999999997,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -1421,12 +1422,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 90
+                  "x": 498.59999999999997,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "IN1",
                 "position": "left",
@@ -1439,12 +1440,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 130
+                  "x": 498.59999999999997,
+                  "y": 72
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 64
                 },
                 "id": "IN2",
                 "position": "left",
@@ -1457,12 +1458,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 557,
-                  "y": 50
+                  "x": 574.1999999999999,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 36
+                  "x": 75.6,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -1475,12 +1476,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 557,
-                  "y": 90
+                  "x": 574.1999999999999,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 76
+                  "x": 75.6,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -1495,12 +1496,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 50
+                  "x": 498.59999999999997,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -1513,12 +1514,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 90
+                  "x": 498.59999999999997,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 76
+                  "y": 46
                 },
                 "id": "IN1",
                 "position": "left",
@@ -1531,12 +1532,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 467,
-                  "y": 130
+                  "x": 498.59999999999997,
+                  "y": 72
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 64
                 },
                 "id": "IN2",
                 "position": "left",
@@ -1551,12 +1552,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 557,
-                  "y": 50
+                  "x": 574.1999999999999,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 36
+                  "x": 75.6,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -1569,12 +1570,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 557,
-                  "y": 90
+                  "x": 574.1999999999999,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 76
+                  "x": 75.6,
+                  "y": 46
                 },
                 "id": "OUT",
                 "position": "right",
@@ -1588,12 +1589,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 467,
-                "y": 50
+                "x": 498.59999999999997,
+                "y": 36
               },
               "relPosition": {
                 "x": 0,
-                "y": 36
+                "y": 28
               },
               "id": "EN",
               "position": "left",
@@ -1606,12 +1607,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 557,
-                "y": 50
+                "x": 574.1999999999999,
+                "y": 36
               },
               "relPosition": {
-                "x": 90,
-                "y": 36
+                "x": 75.6,
+                "y": 28
               },
               "id": "ENO",
               "position": "right",
@@ -1722,11 +1723,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": true,
             "deletable": true
           },
-          "width": 90,
-          "height": 140,
+          "width": 75.6,
+          "height": 77,
           "measured": {
-            "width": 90,
-            "height": 140
+            "width": 75.6,
+            "height": 77
           },
           "draggable": true,
           "selectable": true,
@@ -1737,19 +1738,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "right-rail-rung_PWM_CTRL_1eecedf4-bd5a-42b3-837f-21f13010ff13",
           "type": "powerRail",
           "position": {
-            "x": 817,
-            "y": 30
+            "x": 684.4,
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 684.4,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -1765,12 +1766,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 684.4,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -1785,12 +1786,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 297,
-                "y": 50
+                "x": 684.4,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "right-rail",
               "position": "left",
@@ -1811,11 +1812,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 97,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 97
           },
           "draggable": false,
           "selectable": false,
@@ -1826,25 +1827,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_6e26554f-0d79-4228-a162-e7e5262b5fe7",
           "type": "variable",
           "position": {
-            "x": 33,
-            "y": 74
+            "x": 14,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 105.80000000000001,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 105.80000000000001,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 90
+                  "x": 119.80000000000001,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 105.80000000000001,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -1856,12 +1857,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 193,
-                  "y": 90
+                  "x": 119.80000000000001,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 105.80000000000001,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -1871,12 +1872,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 193,
-                "y": 90
+                "x": 119.80000000000001,
+                "y": 54
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 105.80000000000001,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -1924,25 +1925,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_b5694202-e34c-4756-92ff-6df820270930",
           "type": "variable",
           "position": {
-            "x": 257,
-            "y": 74
+            "x": 218.20000000000002,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 120.19999999999999,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 120.19999999999999,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 90
+                  "x": 218.20000000000002,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -1953,12 +1954,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 90
+                  "x": 218.20000000000002,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -1969,12 +1970,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 257,
-                "y": 90
+                "x": 218.20000000000002,
+                "y": 54
               },
               "relPosition": {
                 "x": 0,
-                "y": 16
+                "y": 9
               },
               "id": "input",
               "position": "left",
@@ -2022,25 +2023,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_09bc37a1-0103-492f-9d18-641a9436ce99",
           "type": "variable",
           "position": {
-            "x": 357,
-            "y": 74
+            "x": 366.4,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 120.19999999999999,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 120.19999999999999,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 517,
-                  "y": 90
+                  "x": 486.59999999999997,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 120.19999999999999,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -2052,12 +2053,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 517,
-                  "y": 90
+                  "x": 486.59999999999997,
+                  "y": 54
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 120.19999999999999,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -2067,12 +2068,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 517,
-                "y": 90
+                "x": 486.59999999999997,
+                "y": 54
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 120.19999999999999,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -2120,25 +2121,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_594fb721-3c80-475b-a81a-0eabae6ea37b",
           "type": "variable",
           "position": {
-            "x": 357,
-            "y": 114
+            "x": 366.4,
+            "y": 63
           },
-          "width": 80,
-          "height": 32,
+          "width": 120.19999999999999,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 120.19999999999999,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 517,
-                  "y": 130
+                  "x": 486.59999999999997,
+                  "y": 72
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 120.19999999999999,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -2150,12 +2151,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 517,
-                  "y": 130
+                  "x": 486.59999999999997,
+                  "y": 72
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 120.19999999999999,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -2165,12 +2166,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 517,
-                "y": 130
+                "x": 486.59999999999997,
+                "y": 72
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 120.19999999999999,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -2209,25 +2210,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_69e1c599-598c-4f14-9a12-f777f4d2d133",
           "type": "variable",
           "position": {
-            "x": 587,
-            "y": 74
+            "x": 586.1999999999999,
+            "y": 45
           },
-          "width": 80,
-          "height": 32,
+          "width": 84.19999999999999,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 84.19999999999999,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 587,
-                  "y": 90
+                  "x": 586.1999999999999,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -2238,12 +2239,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 587,
-                  "y": 90
+                  "x": 586.1999999999999,
+                  "y": 54
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -2254,12 +2255,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 587,
-                "y": 90
+                "x": 586.1999999999999,
+                "y": 54
               },
               "relPosition": {
                 "x": 0,
-                "y": 16
+                "y": 9
               },
               "id": "input",
               "position": "left",
@@ -2369,12 +2370,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
       "id": "rung_PWM_CTRL_dc8c873a-4547-491d-bdd1-bb28dbacebaa",
       "comment": "",
       "defaultBounds": [
-        300,
-        100
+        296,
+        161
       ],
       "reactFlowViewport": [
-        610,
-        254
+        296,
+        161
       ],
       "nodes": [
         {
@@ -2382,18 +2383,18 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "type": "powerRail",
           "position": {
             "x": 0,
-            "y": 30
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -2406,12 +2407,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 130
+                  "x": 0,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 100
+                  "x": 0,
+                  "y": 87
                 },
                 "id": "branch_BLOCK_c196f61b-334d-4fb8-a68c-6d5f6f8177a5_G",
                 "position": "right",
@@ -2427,12 +2428,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 50
+                  "x": 0,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "left-rail",
                 "position": "right",
@@ -2445,12 +2446,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 3,
-                  "y": 130
+                  "x": 0,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 100
+                  "x": 0,
+                  "y": 87
                 },
                 "id": "branch_BLOCK_c196f61b-334d-4fb8-a68c-6d5f6f8177a5_G",
                 "position": "right",
@@ -2464,12 +2465,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 3,
-                "y": 50
+                "x": 0,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "left-rail",
               "position": "right",
@@ -2490,11 +2491,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 161,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 161
           },
           "draggable": false,
           "selectable": false,
@@ -2505,19 +2506,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "BLOCK_c196f61b-334d-4fb8-a68c-6d5f6f8177a5",
           "type": "block",
           "position": {
-            "x": 257,
-            "y": 14
+            "x": 139,
+            "y": 8
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 50
+                  "x": 139,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -2530,12 +2531,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 130
+                  "x": 139,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 79
                 },
                 "id": "G",
                 "position": "left",
@@ -2548,12 +2549,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 170
+                  "x": 139,
+                  "y": 118
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 156
+                  "y": 110
                 },
                 "id": "IN0",
                 "position": "left",
@@ -2566,12 +2567,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 210
+                  "x": 139,
+                  "y": 136
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 196
+                  "y": 128
                 },
                 "id": "IN1",
                 "position": "left",
@@ -2584,12 +2585,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 347,
-                  "y": 50
+                  "x": 214.6,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 36
+                  "x": 75.6,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -2602,12 +2603,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 347,
-                  "y": 130
+                  "x": 214.6,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 116
+                  "x": 75.6,
+                  "y": 79
                 },
                 "id": "OUT",
                 "position": "right",
@@ -2622,12 +2623,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 50
+                  "x": 139,
+                  "y": 36
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 36
+                  "y": 28
                 },
                 "id": "EN",
                 "position": "left",
@@ -2640,12 +2641,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 130
+                  "x": 139,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 116
+                  "y": 79
                 },
                 "id": "G",
                 "position": "left",
@@ -2658,12 +2659,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 170
+                  "x": 139,
+                  "y": 118
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 156
+                  "y": 110
                 },
                 "id": "IN0",
                 "position": "left",
@@ -2676,12 +2677,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 257,
-                  "y": 210
+                  "x": 139,
+                  "y": 136
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 196
+                  "y": 128
                 },
                 "id": "IN1",
                 "position": "left",
@@ -2696,12 +2697,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 347,
-                  "y": 50
+                  "x": 214.6,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 36
+                  "x": 75.6,
+                  "y": 28
                 },
                 "id": "ENO",
                 "position": "right",
@@ -2714,12 +2715,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 347,
-                  "y": 130
+                  "x": 214.6,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 90,
-                  "y": 116
+                  "x": 75.6,
+                  "y": 79
                 },
                 "id": "OUT",
                 "position": "right",
@@ -2733,12 +2734,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 257,
-                "y": 50
+                "x": 139,
+                "y": 36
               },
               "relPosition": {
                 "x": 0,
-                "y": 36
+                "y": 28
               },
               "id": "EN",
               "position": "left",
@@ -2751,12 +2752,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 347,
-                "y": 50
+                "x": 214.6,
+                "y": 36
               },
               "relPosition": {
-                "x": 90,
-                "y": 36
+                "x": 75.6,
+                "y": 28
               },
               "id": "ENO",
               "position": "right",
@@ -2892,11 +2893,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": true,
             "deletable": true
           },
-          "width": 90,
-          "height": 220,
+          "width": 75.6,
+          "height": 141,
           "measured": {
-            "width": 90,
-            "height": 220
+            "width": 75.6,
+            "height": 141
           },
           "draggable": true,
           "selectable": true,
@@ -2907,19 +2908,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "CONTACT_d556110e-39a5-4e16-8fec-6a8a4883312b",
           "type": "contact",
           "position": {
-            "x": 68,
-            "y": 118
+            "x": 29.799999999999997,
+            "y": 80
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 68,
-                  "y": 130
+                  "x": 29.799999999999997,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 12
+                  "y": 7
                 },
                 "id": "input",
                 "position": "left",
@@ -2931,12 +2932,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               },
               {
                 "glbPosition": {
-                  "x": 92,
-                  "y": 130
+                  "x": 51.8,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 24,
-                  "y": 12
+                  "x": 22,
+                  "y": 7
                 },
                 "id": "output",
                 "position": "right",
@@ -2951,12 +2952,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 68,
-                  "y": 130
+                  "x": 29.799999999999997,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 12
+                  "y": 7
                 },
                 "id": "input",
                 "position": "left",
@@ -2970,12 +2971,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 92,
-                  "y": 130
+                  "x": 51.8,
+                  "y": 87
                 },
                 "relPosition": {
-                  "x": 24,
-                  "y": 12
+                  "x": 22,
+                  "y": 7
                 },
                 "id": "output",
                 "position": "right",
@@ -2988,12 +2989,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "inputConnector": {
               "glbPosition": {
-                "x": 68,
-                "y": 130
+                "x": 29.799999999999997,
+                "y": 87
               },
               "relPosition": {
                 "x": 0,
-                "y": 12
+                "y": 7
               },
               "id": "input",
               "position": "left",
@@ -3005,12 +3006,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             },
             "outputConnector": {
               "glbPosition": {
-                "x": 92,
-                "y": 130
+                "x": 51.8,
+                "y": 87
               },
               "relPosition": {
-                "x": 24,
-                "y": 12
+                "x": 22,
+                "y": 7
               },
               "id": "output",
               "position": "right",
@@ -3043,11 +3044,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
               "direction": "input"
             }
           },
-          "width": 24,
-          "height": 24,
+          "width": 22,
+          "height": 14,
           "measured": {
-            "width": 24,
-            "height": 24
+            "width": 22,
+            "height": 14
           },
           "draggable": true,
           "selectable": true,
@@ -3058,19 +3059,19 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "right-rail-rung_PWM_CTRL_dc8c873a-4547-491d-bdd1-bb28dbacebaa",
           "type": "powerRail",
           "position": {
-            "x": 607,
-            "y": 30
+            "x": 296,
+            "y": 0
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 296,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -3086,12 +3087,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 297,
-                  "y": 50
+                  "x": 296,
+                  "y": 36
                 },
                 "relPosition": {
-                  "x": 3,
-                  "y": 20
+                  "x": 0,
+                  "y": 36
                 },
                 "id": "right-rail",
                 "position": "left",
@@ -3106,12 +3107,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 297,
-                "y": 50
+                "x": 296,
+                "y": 36
               },
               "relPosition": {
-                "x": 3,
-                "y": 20
+                "x": 0,
+                "y": 36
               },
               "id": "right-rail",
               "position": "left",
@@ -3132,11 +3133,11 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "selectable": false,
             "deletable": false
           },
-          "width": 3,
-          "height": 40,
+          "width": 0,
+          "height": 161,
           "measured": {
-            "width": 3,
-            "height": 40
+            "width": 0,
+            "height": 161
           },
           "draggable": false,
           "selectable": false,
@@ -3147,25 +3148,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_3dfb85d8-a758-4f5d-8e92-018057bc3e73",
           "type": "variable",
           "position": {
-            "x": 147,
-            "y": 154
+            "x": 14,
+            "y": 109
           },
-          "width": 80,
-          "height": 32,
+          "width": 113,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 113,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 307,
-                  "y": 170
+                  "x": 127,
+                  "y": 118
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 113,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -3177,12 +3178,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 307,
-                  "y": 170
+                  "x": 127,
+                  "y": 118
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 113,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -3192,12 +3193,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 307,
-                "y": 170
+                "x": 127,
+                "y": 118
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 113,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -3245,25 +3246,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_2b975ba7-7d1a-4033-9b78-f39586727bc0",
           "type": "variable",
           "position": {
-            "x": 147,
-            "y": 194
+            "x": 14,
+            "y": 127
           },
-          "width": 80,
-          "height": 32,
+          "width": 113,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 113,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 307,
-                  "y": 210
+                  "x": 127,
+                  "y": 136
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 113,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -3275,12 +3276,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [
               {
                 "glbPosition": {
-                  "x": 307,
-                  "y": 210
+                  "x": 127,
+                  "y": 136
                 },
                 "relPosition": {
-                  "x": 80,
-                  "y": 16
+                  "x": 113,
+                  "y": 9
                 },
                 "id": "output",
                 "position": "right",
@@ -3290,12 +3291,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             ],
             "outputConnector": {
               "glbPosition": {
-                "x": 307,
-                "y": 210
+                "x": 127,
+                "y": 136
               },
               "relPosition": {
-                "x": 80,
-                "y": 16
+                "x": 113,
+                "y": 9
               },
               "id": "output",
               "position": "right",
@@ -3343,25 +3344,25 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
           "id": "VARIABLE_9d51c9c1-0241-40c2-a331-3cf415e9ff41",
           "type": "variable",
           "position": {
-            "x": 377,
-            "y": 114
+            "x": 226.6,
+            "y": 78
           },
-          "width": 80,
-          "height": 32,
+          "width": 55.400000000000006,
+          "height": 18,
           "measured": {
-            "width": 80,
-            "height": 32
+            "width": 55.400000000000006,
+            "height": 18
           },
           "data": {
             "handles": [
               {
                 "glbPosition": {
-                  "x": 377,
-                  "y": 130
+                  "x": 226.6,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -3372,12 +3373,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "inputHandles": [
               {
                 "glbPosition": {
-                  "x": 377,
-                  "y": 130
+                  "x": 226.6,
+                  "y": 87
                 },
                 "relPosition": {
                   "x": 0,
-                  "y": 16
+                  "y": 9
                 },
                 "id": "input",
                 "position": "left",
@@ -3388,12 +3389,12 @@ FUNCTION_BLOCK FB_CUSTOM_PWM_CTRL
             "outputHandles": [],
             "inputConnector": {
               "glbPosition": {
-                "x": 377,
-                "y": 130
+                "x": 226.6,
+                "y": 87
               },
               "relPosition": {
                 "x": 0,
-                "y": 16
+                "y": 9
               },
               "id": "input",
               "position": "left",
