@@ -1,2 +1,8 @@
-.DS_store
+# macOS balast
+.DS_Store
+
+# Lokální nastavení zařízení (deska, COM port, IP, pin mapping)
+devices/configuration.json
+devices/pin-mapping.json
+
 OpenPLC Simulator/
